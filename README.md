@@ -4,11 +4,16 @@ The official flow registry for [iphone-use](https://github.com/leeguooooo/iphone
 A flow is a reviewed, deterministic script that operates one iPhone app end to end.
 Once installed, a repeated phone task is **one command, no model, no screenshots**.
 
+<p align="center">
+  <a href="#trust">Trust</a> · <a href="#contributing">Contributing</a> · <a href="#reporting-a-broken-flow">Reporting a broken flow</a>
+</p>
+
+**Inspect the registry first.** With iphone-use installed, update the local copy and list the available flows. Check the risk, verification status and required inputs before choosing a flow.
+
 ```bash
 MCP="$HOME/Applications/iPhoneUse.app/Contents/MacOS/iphone-use-mcp"
 "$MCP" flow update                                   # mirror this repo into ~/.iphone-use/flows
 "$MCP" flow list                                     # id · risk · verified · inputs · name
-PHONE_REMOTE_TOKEN=… "$MCP" flow run health/export-all-zh-cn
 ```
 
 MCP clients (Claude Code, Claude Desktop) get the same as `phone_flow_list`,
